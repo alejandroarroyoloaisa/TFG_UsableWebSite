@@ -1,0 +1,70 @@
+.busqueda-diccionario-box {
+    max-width: 900px;
+    margin: 0 auto 32px auto;
+    background: #f9f9fc;
+    border-radius: 18px;
+    box-shadow: 0 2px 16px #0001;
+    padding: 32px 24px;
+    text-align: center;
+}
+
+.busqueda-diccionario-title {
+    font-size: 2em;
+    color: #30297f;
+    margin-bottom: 28px;
+    font-weight: bold;
+}
+
+.busqueda-diccionario-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.busqueda-col,
+.diccionario-col {
+    flex: 1 1 260px;
+    min-width: 200px;
+    max-width: 400px;
+    text-align: center;
+}
+
+.vertical-divider {
+    width: 1px;
+    background: #d2d2e6;
+    min-height: 120px;
+    align-self: stretch;
+    margin: 0 18px;
+    display: block;
+}
+
+#indice-letras-inicio a:hover {
+    color: #0a98f0 !important;
+}
+
+.horizontal-divider {
+    display: none;
+    border: none;
+    border-top: 0.5px solid #30297f;
+    width: 80%;
+    margin: 24px auto;
+}
+
+@media (max-width: 800px) {
+    .busqueda-diccionario-content {
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .vertical-divider {
+        display: none;
+    }
+
+    .horizontal-divider {
+        display: block;
+    }
+}

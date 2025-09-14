@@ -1,0 +1,182 @@
+[
+    {
+        "id_producto": 1,
+        "nombre": "Alimento para gatos",
+        "precio": 15.99,
+        "descripcion": "Alimento balanceado para gatos adultos, rico en proteínas y vitaminas."
+    },
+    {
+        "id_producto": 2,
+        "nombre": "Correa retráctil para perros",
+        "precio": 20.50,
+        "descripcion": "Correa retráctil de 5 metros para pasear a perros, ideal para entrenamiento."
+    },
+    {
+        "id_producto": 3,
+        "nombre": "Collar antipulgas",
+        "precio": 8.99,
+        "descripcion": "Collar ajustable que protege a tu mascota de pulgas y garrapatas durante varios meses."
+    },
+    {
+        "id_producto": 4,
+        "nombre": "Juguete mordedor para cachorros",
+        "precio": 7.50,
+        "descripcion": "Juguete de goma resistente para cachorros, ideal para aliviar la dentición y el aburrimiento."
+    },
+    {
+        "id_producto": 5,
+        "nombre": "Shampoo hipoalergénico",
+        "precio": 12.75,
+        "descripcion": "Shampoo suave formulado especialmente para mascotas con piel sensible o alergias."
+    },
+    {
+        "id_producto": 6,
+        "nombre": "Cepillo para gatos",
+        "precio": 5.99,
+        "descripcion": "Cepillo de cerdas suaves para acicalar el pelaje de los gatos y eliminar el pelo suelto."
+    },
+    {
+        "id_producto": 7,
+        "nombre": "Snacks dentales para perros",
+        "precio": 9.25,
+        "descripcion": "Snacks sabrosos que ayudan a mantener la salud dental de los perros, reduciendo el sarro."
+    },
+    {
+        "id_producto": 8,
+        "nombre": "Arenero para gatos",
+        "precio": 25.00,
+        "descripcion": "Arenero espacioso y fácil de limpiar, con filtro de carbono para eliminar olores."
+    },
+    {
+        "id_producto": 9,
+        "nombre": "Suplemento vitamínico para mascotas",
+        "precio": 18.99,
+        "descripcion": "Suplemento multivitamínico que promueve la salud general y el bienestar de las mascotas."
+    },
+    {
+        "id_producto": 10,
+        "nombre": "Cama ortopédica para perros",
+        "precio": 35.50,
+        "descripcion": "Cama cómoda y ortopédica para perros mayores o con problemas articulares, con relleno de espuma viscoelástica."
+    },
+    {
+        "id_producto": 11,
+        "nombre": "Transportín rígido mediano",
+        "precio": 29.99,
+        "descripcion": "Transportín seguro y ventilado para gatos y perros pequeños, ideal para viajes y visitas al veterinario."
+    },
+    {
+        "id_producto": 12,
+        "nombre": "Comedero antideslizante",
+        "precio": 6.50,
+        "descripcion": "Comedero de acero inoxidable con base antideslizante para evitar derrames."
+    },
+    {
+        "id_producto": 13,
+        "nombre": "Rascador para gatos",
+        "precio": 22.90,
+        "descripcion": "Rascador de sisal con base estable para el cuidado de las uñas y el entretenimiento de tu gato."
+    },
+    {
+        "id_producto": 14,
+        "nombre": "Pipetas antiparasitarias",
+        "precio": 14.99,
+        "descripcion": "Pipetas mensuales para la prevención de pulgas y garrapatas en perros y gatos."
+    },
+    {
+        "id_producto": 15,
+        "nombre": "Cortaúñas profesional",
+        "precio": 8.25,
+        "descripcion": "Cortaúñas de acero inoxidable para mascotas, seguro y fácil de usar."
+    },
+    {
+        "id_producto": 16,
+        "nombre": "Juguete interactivo dispensador de comida",
+        "precio": 13.99,
+        "descripcion": "Juguete que estimula la mente y la actividad física, dispensando premios o pienso."
+    },
+    {
+        "id_producto": 17,
+        "nombre": "Spray limpiador de oídos",
+        "precio": 11.50,
+        "descripcion": "Solución suave para la higiene regular de los oídos de perros y gatos."
+    },
+    {
+        "id_producto": 18,
+        "nombre": "Manta térmica para mascotas",
+        "precio": 27.80,
+        "descripcion": "Manta eléctrica de bajo voltaje para mantener a tu mascota cálida en invierno."
+    },
+    {
+        "id_producto": 19,
+        "nombre": "Kit de cepillos dentales",
+        "precio": 7.99,
+        "descripcion": "Kit con cepillo y pasta dental especial para la higiene bucal de perros y gatos."
+    },
+    {
+        "id_producto": 20,
+        "nombre": "Bebedero automático",
+        "precio": 19.95,
+        "descripcion": "Fuente de agua automática que anima a tu mascota a beber más y mantenerse hidratada."
+    },
+    {
+        "id_producto": 21,
+        "nombre": "Bolsa de premios para adiestramiento",
+        "precio": 6.99,
+        "descripcion": "Bolsa práctica para llevar premios durante el paseo o el adiestramiento."
+    },
+    {
+        "id_producto": 22,
+        "nombre": "Spray repelente de orina",
+        "precio": 9.50,
+        "descripcion": "Spray educativo para evitar que tu mascota orine en lugares no deseados."
+    },
+    {
+        "id_producto": 23,
+        "nombre": "Suplemento de Omega 3 para perros y gatos",
+        "precio": 16.80,
+        "descripcion": "Aceite de salmón rico en Omega 3 para mejorar piel y pelaje."
+    },
+    {
+        "id_producto": 24,
+        "nombre": "Cinturón de seguridad para coche",
+        "precio": 8.99,
+        "descripcion": "Cinturón ajustable para transportar a tu mascota de forma segura en el coche."
+    },
+    {
+        "id_producto": 25,
+        "nombre": "Guantes de cepillado",
+        "precio": 7.25,
+        "descripcion": "Guantes con cerdas de silicona para eliminar el pelo muerto mientras acaricias a tu mascota."
+    },
+    {
+        "id_producto": 26,
+        "nombre": "Arena aglomerante para gatos",
+        "precio": 13.50,
+        "descripcion": "Arena de alta absorción y control de olores para areneros de gatos."
+    },
+    {
+        "id_producto": 27,
+        "nombre": "Bolsas biodegradables para excrementos",
+        "precio": 4.99,
+        "descripcion": "Paquete de 60 bolsas biodegradables para recoger los excrementos de tu mascota."
+    },
+    {
+        "id_producto": 28,
+        "nombre": "Chaleco reflectante para perros",
+        "precio": 10.99,
+        "descripcion": "Chaleco de alta visibilidad para paseos nocturnos o con poca luz."
+    },
+    {
+        "id_producto": 29,
+        "nombre": "Spray desenredante para pelaje",
+        "precio": 8.75,
+        "descripcion": "Spray que facilita el cepillado y elimina nudos en el pelaje de perros y gatos."
+    },
+    {
+        "id_producto": 30,
+        "nombre": "Kit de primeros auxilios para mascotas",
+        "precio": 21.99,
+        "descripcion": "Kit completo con vendas, desinfectante y accesorios básicos para emergencias."
+    }
+]

@@ -1,0 +1,74 @@
+body .rounded-box {
+    width: 500px !important;
+    max-width: 90vw;
+    height: auto !important;
+    min-height: unset !important;
+    padding: 18px 10px !important;
+    margin: 0 auto 24px auto !important;
+}
+
+
+.btn-coincidencias {
+    min-width: 120px;
+    width: 120px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-coincidencias.coincidencias-disponibles:hover {
+    background: #0a98f0 !important;
+    color: #fff !important;
+}
+
+#indice-letras a:hover {
+    color: #0a98f0 !important;
+}
+
+.hr-diccionario {
+    border: none;
+    border-top: 2px solid #30297f;
+    width: 60%;
+    margin: 20px auto 32px auto;
+}
+
+
+
+.letra-animada {
+    animation: letra-movimiento 0.9s cubic-bezier(.36, 1.56, .64, 1) both;
+    border-radius: 10px;
+}
+
+@keyframes letra-movimiento {
+    0% {
+        transform: translateX(0) scale(1);
+    }
+
+    20% {
+        transform: translateX(40px) scale(1);
+    }
+
+    40% {
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* Spinner estilo simple */
+.spinner {
+    border: 6px solid #eee;
+    border-top: 6px solid #30297f;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

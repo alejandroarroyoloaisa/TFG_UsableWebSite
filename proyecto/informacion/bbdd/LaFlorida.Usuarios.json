@@ -1,0 +1,775 @@
+[{
+  "_id": {
+    "$oid": "6637cb49790ecac144e81d57"
+  },
+  "username": "maria123",
+  "password": "contraseña123",
+  "nombre": "María Pérez",
+  "direccion": "Calle Principal 123",
+  "numero_telefono": "123456789",
+  "mascotas": [
+    {
+      "id_mascota": 1,
+      "nombre": "Max",
+      "tipo": "Perro",
+      "edad": 5,
+      "peso": 8.5,
+      "cita": [
+        {
+          "id_cita": 9,
+          "fecha": "2025-01-10",
+          "descripcion": "Se realizó control de rutina. Animal en buen estado general. Se recomendó continuar con alimentación balanceada y realizar desparasitación interna en 15 días."
+        },
+        {
+          "id_cita": 10,
+          "fecha": "2025-01-22",
+          "descripcion": "Consulta por vómitos. Se administró medicación antiemética y se indicó dieta blanda durante 48 horas. Control en 3 días si persisten los síntomas."
+        },
+        {
+          "id_cita": 11,
+          "fecha": "2025-02-02",
+          "descripcion": "Revisión postoperatoria por esterilización. La herida cicatriza adecuadamente. Se indicó continuar con antibióticos por 3 días más y evitar actividad física intensa."
+        }
+      ]
+    }
+  ],
+  "pedidos": [],
+  "carrito": [],
+  "mensajes": [
+    {
+      "emisor": "admin",
+      "receptor": "maria123",
+      "mensaje": "Hola María, recuerda que Max tiene cita para vacunación anual el 10 de mayo.",
+      "fecha": "2024-05-08",
+      "hora": "09:30",
+      "leido": true
+    },
+    {
+      "emisor": "maria123",
+      "receptor": "admin",
+      "mensaje": "Gracias por recordarme, estaremos puntuales.",
+      "fecha": "2024-05-08",
+      "hora": "10:00",
+      "leido": true
+    },
+    {
+      "emisor": "admin",
+      "receptor": "maria123",
+      "mensaje": "Genial, aquí nos veremos María.",
+      "fecha": "2025-05-27",
+      "hora": "11:15",
+      "leido": true
+    },
+    {
+      "emisor": "maria123",
+      "receptor": "admin",
+      "mensaje": "Buenas tardes, don Alfonso. Si acabo de adoptar una perrita, ¿cuánto tengo que esperar para vacunarla?",
+      "fecha": "2025-05-27",
+      "hora": "17:34",
+      "leido": true
+    },
+    {
+      "emisor": "maria123",
+      "receptor": "admin",
+      "mensaje": "Creo que tiene apenas unos meses",
+      "fecha": "2025-05-27",
+      "hora": "17:37",
+      "leido": true
+    },
+    {
+      "emisor": "admin",
+      "receptor": "maria123",
+      "mensaje": "Buenas tardes. A partir de los tres meses ya la puede empezar a traer",
+      "fecha": "2025-05-27",
+      "hora": "17:38",
+      "leido": true
+    },
+    {
+      "emisor": "admin",
+      "receptor": "maria123",
+      "mensaje": "¿Cree que tiene buena salud?",
+      "fecha": "2025-05-27",
+      "hora": "17:41",
+      "leido": true
+    },
+    {
+      "emisor": "maria123",
+      "receptor": "admin",
+      "mensaje": "Sí. Al menos no parece que esté dando problemas",
+      "fecha": "2025-06-01",
+      "hora": "15:17",
+      "leido": true
+    },
+    {
+      "emisor": "maria123",
+      "receptor": "admin",
+      "mensaje": "Creo que se encuentra bien pero la voy a llevar por si acaso",
+      "fecha": "2025-06-01",
+      "hora": "15:17",
+      "leido": true
+    },
+    {
+      "emisor": "admin",
+      "receptor": "maria123",
+      "mensaje": "Estupendo, puede pasarse cuando quiera. Coja cita para que no tenga que esperar, por favor",
+      "fecha": "2025-06-01",
+      "hora": "15:21",
+      "leido": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6637cb49790ecac144e81d58"
+  },
+  "username": "juanito78",
+  "password": "miclave",
+  "nombre": "Juan García",
+  "direccion": "Avenida Central 456",
+  "numero_telefono": "987654321",
+  "mascotas": [
+    {
+      "id_mascota": 2,
+      "nombre": "Luna",
+      "tipo": "Gato",
+      "edad": 3,
+      "peso": 4.2,
+      "cita": [
+        {
+          "id_cita": 2,
+          "fecha": "2024-05-15",
+          "descripcion": "Revisión dental"
+        },
+        {
+          "id_cita": 12,
+          "fecha": "2025-02-15",
+          "descripcion": "Aplicación de vacuna anual. Animal en buenas condiciones. Se entregó certificado y se indicó control en un año, salvo cambios de salud."
+        },
+        {
+          "id_cita": 13,
+          "fecha": "2025-02-28",
+          "descripcion": "Consulta por cojera. Se realizó radiografía y no se evidencian fracturas. Se recomendó reposo por 5 días y analgésico cada 12 horas por 3 días."
+        }
+      ]
+    },
+    {
+      "id_mascota": 3,
+      "nombre": "Rocky",
+      "tipo": "Perro",
+      "edad": 2,
+      "peso": 7.8,
+      "cita": [
+        {
+          "id_cita": 3,
+          "fecha": "2024-06-01",
+          "descripcion": "Desparasitación"
+        },
+        {
+          "id_cita": 14,
+          "fecha": "2025-03-06",
+          "descripcion": "Control dermatológico. Se diagnosticó dermatitis alérgica. Se recetó shampoo medicado y antihistamínico por una semana."
+        },
+        {
+          "id_cita": 15,
+          "fecha": "2025-03-12",
+          "descripcion": "Chequeo general. Animal presenta leve sobrepeso. Se aconsejó reducir ración diaria y aumentar la actividad física controlada."
+        },
+        {
+          "id_cita": 16,
+          "fecha": "2025-03-25",
+          "descripcion": "Consulta por diarrea leve. Se recomendó dieta a base de arroz y pollo cocido por 2 días. Se recetó probiótico. Revaluar si no hay mejoría."
+        }
+      ]
+    }
+  ],
+  "pedidos": [
+    {
+      "id_pedido": 1,
+      "fecha": "2024-04-28",
+      "precio_total": 35.5,
+      "productos": [
+        {
+          "id_producto": 1,
+          "cantidad": 1,
+          "precio": 15
+        },
+        {
+          "id_producto": 2,
+          "cantidad": 2,
+          "precio": 10.25
+        }
+      ]
+    },
+    {
+      "id_pedido": "1715021353765",
+      "fecha": "2024-05-06",
+      "precio_total": "41",
+      "productos": [
+        {
+          "id_producto": "4",
+          "cantidad": "3",
+          "precio": "7.5"
+        },
+        {
+          "id_producto": "7",
+          "cantidad": "2",
+          "precio": "9.25"
+        }
+      ]
+    },
+    {
+      "id_pedido": "1715093489826",
+      "fecha": "2024-05-07",
+      "precio_total": "822.95",
+      "productos": [
+        {
+          "id_producto": "3",
+          "cantidad": "1",
+          "precio": "8.99"
+        },
+        {
+          "id_producto": "4",
+          "cantidad": "100",
+          "precio": "7.5"
+        },
+        {
+          "id_producto": "1",
+          "cantidad": "4",
+          "precio": "15.99"
+        }
+      ]
+    },
+    {
+      "id_pedido": "1747738863148",
+      "fecha": "2025-05-20",
+      "precio_total": "920.73",
+      "productos": [
+        {
+          "id_producto": "3",
+          "cantidad": "99",
+          "precio": "8.99"
+        },
+        {
+          "id_producto": "5",
+          "cantidad": "1",
+          "precio": "12.75"
+        },
+        {
+          "id_producto": "6",
+          "cantidad": "3",
+          "precio": "5.99"
+        }
+      ]
+    },
+    {
+      "id_pedido": "1749128413309",
+      "fecha": "2025-06-05",
+      "precio_total": "54.489999999999995",
+      "productos": [
+        {
+          "id_producto": "9",
+          "cantidad": "1",
+          "precio": "18.99"
+        },
+        {
+          "id_producto": "10",
+          "cantidad": "1",
+          "precio": "35.5"
+        }
+      ]
+    }
+  ],
+  "carrito": [
+    {
+      "id_producto": "3",
+      "cantidad": 1
+    }
+  ],
+  "mensajes": [
+    {
+      "emisor": "admin",
+      "receptor": "juanito78",
+      "mensaje": "Hola Juan, ¿cómo sigue Luna después de la revisión dental?",
+      "fecha": "2024-05-16",
+      "hora": "11:15",
+      "leido": true
+    },
+    {
+      "emisor": "juanito78",
+      "receptor": "admin",
+      "mensaje": "Está mucho mejor, gracias por la atención.",
+      "fecha": "2024-05-16",
+      "hora": "11:45",
+      "leido": true
+    },
+    {
+      "emisor": "juanito78",
+      "receptor": "admin",
+      "mensaje": "Buenas tardes, mi perro tiene vómitos y diarrea. ¿Qué le podría pasar?",
+      "fecha": "2025-05-27",
+      "hora": "15:04",
+      "leido": true
+    },
+    {
+      "emisor": "admin",
+      "receptor": "juanito78",
+      "mensaje": "Buenas tardes, Juan. La verdad que así sin más no sabría decirte, pero pide una cita y lo vemos enseguida. O si quieres tráigalo de urgencia.",
+      "fecha": "2025-05-27",
+      "hora": "15:06",
+      "leido": true
+    },
+    {
+      "emisor": "juanito78",
+      "receptor": "admin",
+      "mensaje": "Entendido, muchas gracias",
+      "fecha": "2025-05-27",
+      "hora": "18:18",
+      "leido": true
+    },
+    {
+      "emisor": "admin",
+      "receptor": "juanito78",
+      "mensaje": "Estupendo",
+      "fecha": "2025-05-27",
+      "hora": "18:19",
+      "leido": true
+    }
+  ],
+  "__v": 56
+},
+{
+  "_id": {
+    "$oid": "6637cb49790ecac144e81d59"
+  },
+  "username": "luisa_vetlover",
+  "password": "luisa123",
+  "nombre": "Luisa Martínez",
+  "direccion": "Calle del Parque 789",
+  "numero_telefono": "555123456",
+  "mascotas": [
+    {
+      "id_mascota": 4,
+      "nombre": "Toby",
+      "tipo": "Perro",
+      "edad": 4,
+      "peso": 10.2,
+      "cita": [
+        {
+          "id_cita": 4,
+          "fecha": "2024-05-20",
+          "descripcion": "Revisión general"
+        },
+        {
+          "id_cita": 17,
+          "fecha": "2025-04-01",
+          "descripcion": "Extracción de espina en almohadilla. Se limpió con antiséptico, se colocó vendaje y se recetó antibiótico tópico. Control en 48 horas."
+        },
+        {
+          "id_cita": 18,
+          "fecha": "2025-04-09",
+          "descripcion": "Vacunación contra rabia. Sin reacciones adversas. Animal tranquilo durante el procedimiento. Próxima dosis en un año."
+        },
+        {
+          "id_cita": 19,
+          "fecha": "2025-04-18",
+          "descripcion": "Control por pérdida de apetito. Se descartaron infecciones agudas. Se indicó suplemento vitamínico y control en 5 días."
+        }
+      ]
+    }
+  ],
+  "pedidos": [],
+  "carrito": [],
+  "mensajes": [
+    {
+      "emisor": "admin",
+      "receptor": "luisa_vetlover",
+      "mensaje": "Hola Luisa, la revisión general de Toby será el 20 de mayo a las 3 PM.",
+      "fecha": "2024-05-18",
+      "hora": "14:00",
+      "leido": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6637cb49790ecac144e81d5a"
+  },
+  "username": "ana_petcare",
+  "password": "ana321",
+  "nombre": "Ana Rodríguez",
+  "direccion": "Avenida del Bosque 123",
+  "numero_telefono": "555789123",
+  "mascotas": [
+    {
+      "id_mascota": 5,
+      "nombre": "Lola",
+      "tipo": "Gato",
+      "edad": 2,
+      "peso": 5.5,
+      "cita": [
+        {
+          "id_cita": 5,
+          "fecha": "2024-06-05",
+          "descripcion": "Vacunación"
+        },
+        {
+          "id_cita": 20,
+          "fecha": "2025-04-27",
+          "descripcion": "Consulta por secreción ocular. Se diagnosticó conjuntivitis. Se indicó colirio antibiótico 3 veces al día por 7 días."
+        },
+        {
+          "id_cita": 21,
+          "fecha": "2025-05-03",
+          "descripcion": "Control de parásitos. Se aplicó antiparasitario externo e interno. Animal sin signos de infestación visible."
+        }
+      ]
+    }
+  ],
+  "pedidos": [],
+  "carrito": [],
+  "mensajes": [
+    {
+      "emisor": "admin",
+      "receptor": "ana_petcare",
+      "mensaje": "Recuerda la cita para la vacunación de Lola el 5 de junio.",
+      "fecha": "2024-06-01",
+      "hora": "09:00",
+      "leido": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6637cb49790ecac144e81d5b"
+  },
+  "username": "carlos_animallover",
+  "password": "carlos456",
+  "nombre": "Carlos López",
+  "direccion": "Calle de los Pinos 456",
+  "numero_telefono": "555456789",
+  "mascotas": [
+    {
+      "id_mascota": 6,
+      "nombre": "Buddy",
+      "tipo": "Perro",
+      "edad": 1,
+      "peso": 6.8,
+      "cita": [
+        {
+          "id_cita": 6,
+          "fecha": "2024-06-10",
+          "descripcion": "Vacunación inicial"
+        },
+        {
+          "id_cita": 22,
+          "fecha": "2025-05-15",
+          "descripcion": "Revisión por tos persistente. Se auscultaron pulmones. Se indicó jarabe expectorante por 5 días y evitar cambios bruscos de temperatura."
+        }
+      ]
+    },
+    {
+      "id_mascota": 7,
+      "nombre": "Simba",
+      "tipo": "Gato",
+      "edad": 3,
+      "peso": 4.9,
+      "cita": [
+        {
+          "id_cita": 7,
+          "fecha": "2024-06-15",
+          "descripcion": "Revisión anual"
+        },
+        {
+          "id_cita": 23,
+          "fecha": "2025-05-28",
+          "descripcion": "Consulta por picazón intensa. Se sospecha sarna sarcóptica. Se tomó muestra para raspado cutáneo y se inició tratamiento preventivo hasta confirmar diagnóstico."
+        }
+      ]
+    }
+  ],
+  "pedidos": [],
+  "carrito": [],
+  "mensajes": [
+    {
+      "emisor": "admin",
+      "receptor": "carlos_animallover",
+      "mensaje": "Hola Carlos, recuerda que Buddy tiene su vacunación inicial el 10 de junio.",
+      "fecha": "2024-06-08",
+      "hora": "16:30",
+      "leido": true
+    },
+    {
+      "emisor": "carlos_animallover",
+      "receptor": "admin",
+      "mensaje": "Claro, muchas gracias, estaremos allí.",
+      "fecha": "2024-06-08",
+      "hora": "17:00",
+      "leido": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6638a29462a5e021d52f4d9e"
+  },
+  "username": "admin",
+  "password": "admin",
+  "nombre": "admin",
+  "direccion": "",
+  "numero_telefono": "",
+  "mascotas": [
+    {
+      "id_mascota": 1,
+      "nombre": "Max",
+      "tipo": "Perro",
+      "edad": 5,
+      "peso": 8.5,
+      "cita": [
+        {
+          "id_cita": 9,
+          "fecha": "2025-01-10",
+          "descripcion": "Se realizó control de rutina. Animal en buen estado general. Se recomendó continuar con alimentación balanceada y realizar desparasitación interna en 15 días."
+        },
+        {
+          "id_cita": 10,
+          "fecha": "2025-01-22",
+          "descripcion": "Consulta por vómitos. Se administró medicación antiemética y se indicó dieta blanda durante 48 horas. Control en 3 días si persisten los síntomas."
+        },
+        {
+          "id_cita": 11,
+          "fecha": "2025-02-02",
+          "descripcion": "Revisión postoperatoria por esterilización. La herida cicatriza adecuadamente. Se indicó continuar con antibióticos por 3 días más y evitar actividad física intensa."
+        }
+      ]
+    },
+    {
+      "id_mascota": 2,
+      "nombre": "Luna",
+      "tipo": "Gato",
+      "edad": 3,
+      "peso": 4.2,
+      "cita": [
+        {
+          "id_cita": 2,
+          "fecha": "2024-05-15",
+          "descripcion": "Revisión dental"
+        },
+        {
+          "id_cita": 12,
+          "fecha": "2025-02-15",
+          "descripcion": "Aplicación de vacuna anual. Animal en buenas condiciones. Se entregó certificado y se indicó control en un año, salvo cambios de salud."
+        },
+        {
+          "id_cita": 13,
+          "fecha": "2025-02-28",
+          "descripcion": "Consulta por cojera. Se realizó radiografía y no se evidencian fracturas. Se recomendó reposo por 5 días y analgésico cada 12 horas por 3 días."
+        }
+      ]
+    },
+    {
+      "id_mascota": 3,
+      "nombre": "Rocky",
+      "tipo": "Perro",
+      "edad": 2,
+      "peso": 7.8,
+      "cita": [
+        {
+          "id_cita": 3,
+          "fecha": "2024-06-01",
+          "descripcion": "Desparasitación"
+        },
+        {
+          "id_cita": 14,
+          "fecha": "2025-03-06",
+          "descripcion": "Control dermatológico. Se diagnosticó dermatitis alérgica. Se recetó shampoo medicado y antihistamínico por una semana."
+        },
+        {
+          "id_cita": 15,
+          "fecha": "2025-03-12",
+          "descripcion": "Chequeo general. Animal presenta leve sobrepeso. Se aconsejó reducir ración diaria y aumentar la actividad física controlada."
+        },
+        {
+          "id_cita": 16,
+          "fecha": "2025-03-25",
+          "descripcion": "Consulta por diarrea leve. Se recomendó dieta a base de arroz y pollo cocido por 2 días. Se recetó probiótico. Revaluar si no hay mejoría."
+        }
+      ]
+    },
+    {
+      "id_mascota": 4,
+      "nombre": "Toby",
+      "tipo": "Perro",
+      "edad": 4,
+      "peso": 10.2,
+      "cita": [
+        {
+          "id_cita": 4,
+          "fecha": "2024-05-20",
+          "descripcion": "Revisión general"
+        },
+        {
+          "id_cita": 17,
+          "fecha": "2025-04-01",
+          "descripcion": "Extracción de espina en almohadilla. Se limpió con antiséptico, se colocó vendaje y se recetó antibiótico tópico. Control en 48 horas."
+        },
+        {
+          "id_cita": 18,
+          "fecha": "2025-04-09",
+          "descripcion": "Vacunación contra rabia. Sin reacciones adversas. Animal tranquilo durante el procedimiento. Próxima dosis en un año."
+        },
+        {
+          "id_cita": 19,
+          "fecha": "2025-04-18",
+          "descripcion": "Control por pérdida de apetito. Se descartaron infecciones agudas. Se indicó suplemento vitamínico y control en 5 días."
+        }
+      ]
+    },
+    {
+      "id_mascota": 5,
+      "nombre": "Lola",
+      "tipo": "Gato",
+      "edad": 2,
+      "peso": 5.5,
+      "cita": [
+        {
+          "id_cita": 5,
+          "fecha": "2024-06-05",
+          "descripcion": "Vacunación"
+        },
+        {
+          "id_cita": 20,
+          "fecha": "2025-04-27",
+          "descripcion": "Consulta por secreción ocular. Se diagnosticó conjuntivitis. Se indicó colirio antibiótico 3 veces al día por 7 días."
+        },
+        {
+          "id_cita": 21,
+          "fecha": "2025-05-03",
+          "descripcion": "Control de parásitos. Se aplicó antiparasitario externo e interno. Animal sin signos de infestación visible."
+        }
+      ]
+    },
+    {
+      "id_mascota": 6,
+      "nombre": "Buddy",
+      "tipo": "Perro",
+      "edad": 1,
+      "peso": 6.8,
+      "cita": [
+        {
+          "id_cita": 6,
+          "fecha": "2024-06-10",
+          "descripcion": "Vacunación inicial"
+        },
+        {
+          "id_cita": 22,
+          "fecha": "2025-05-15",
+          "descripcion": "Revisión por tos persistente. Se auscultaron pulmones. Se indicó jarabe expectorante por 5 días y evitar cambios bruscos de temperatura."
+        }
+      ]
+    },
+    {
+      "id_mascota": 7,
+      "nombre": "Simba",
+      "tipo": "Gato",
+      "edad": 3,
+      "peso": 4.9,
+      "cita": [
+        {
+          "id_cita": 7,
+          "fecha": "2024-06-15",
+          "descripcion": "Revisión anual"
+        },
+        {
+          "id_cita": 23,
+          "fecha": "2025-05-28",
+          "descripcion": "Consulta por picazón intensa. Se sospecha sarna sarcóptica. Se tomó muestra para raspado cutáneo y se inició tratamiento preventivo hasta confirmar diagnóstico."
+        }
+      ]
+    }
+  ],
+  "pedidos": [
+    {
+      "id_pedido": "1715020592509",
+      "fecha": "2024-05-06",
+      "precio_total": 115.96,
+      "productos": [
+        {
+          "id_producto": "9",
+          "cantidad": "3",
+          "precio": "18.99"
+        },
+        {
+          "id_producto": "8",
+          "cantidad": "2",
+          "precio": "25"
+        },
+        {
+          "id_producto": "3",
+          "cantidad": "1",
+          "precio": "8.99"
+        }
+      ]
+    },
+    {
+      "id_pedido": "1715020685932",
+      "fecha": "2024-05-06",
+      "precio_total": 25.48,
+      "productos": [
+        {
+          "id_producto": "3",
+          "cantidad": "2",
+          "precio": "8.99"
+        },
+        {
+          "id_producto": "4",
+          "cantidad": "1",
+          "precio": "7.5"
+        }
+      ]
+    },
+    {
+      "id_pedido": "1715020740898",
+      "fecha": "2024-05-06",
+      "precio_total": 31.98,
+      "productos": [
+        {
+          "id_producto": "1",
+          "cantidad": "2",
+          "precio": "15.99"
+        }
+      ]
+    },
+    {
+      "id_pedido": "1715108504433",
+      "fecha": "2024-05-07",
+      "precio_total": "72.7",
+      "productos": [
+        {
+          "id_producto": "3",
+          "cantidad": "5",
+          "precio": "8.99"
+        },
+        {
+          "id_producto": "7",
+          "cantidad": "3",
+          "precio": "9.25"
+        }
+      ]
+    }
+  ],
+  "carrito": [
+    {
+      "id_producto": "3",
+      "cantidad": 1
+    },
+    {
+      "id_producto": "8",
+      "cantidad": 1
+    },
+    {
+      "id_producto": "6",
+      "cantidad": 2
+    }
+  ],
+  "__v": 323
+}]

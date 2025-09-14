@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "663b95f612363c3378ea4ecc"
+  },
+  "fecha": "10-05-2024",
+  "hora": "10:30",
+  "username": "juanito78"
+},
+{
+  "_id": {
+    "$oid": "663b960112363c3378ea4ece"
+  },
+  "fecha": "10-05-2024",
+  "hora": "10:00",
+  "username": "juanito78"
+},
+{
+  "_id": {
+    "$oid": "663b960e12363c3378ea4ed0"
+  },
+  "fecha": "10-05-2024",
+  "hora": "11:00",
+  "username": "juanito78"
+},
+{
+  "_id": {
+    "$oid": "6840acd0640d04d2ee65fce9"
+  },
+  "fecha": "18-06-2025",
+  "hora": "11:30",
+  "username": "juanito78",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6841b0b7afc676b26de51868"
+  },
+  "fecha": "13-06-2025",
+  "hora": "19:00",
+  "username": "juanito78",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6841b1bbafc676b26de5189b"
+  },
+  "fecha": "19-06-2025",
+  "hora": "9:00",
+  "username": "ana_petcare",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6841b5d4afc676b26de518c0"
+  },
+  "fecha": "19-06-2025",
+  "hora": "18:00",
+  "username": "juanito78",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6841bdba6728d98ffd6f5007"
+  },
+  "fecha": "28-06-2025",
+  "hora": "13:00",
+  "username": "juanito78",
+  "__v": 0
+}]
